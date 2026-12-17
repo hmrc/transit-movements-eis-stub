@@ -5,7 +5,7 @@ import sbt._
 object AppDependencies {
 
   private val catsVersion      = "2.13.0"
-  private val bootstrapVersion = "10.9.0"
+  private val bootstrapVersion = "10.10.0"
   private val catsRetryVersion = "4.0.0"
   private val pekkoVersion     = "1.6.0"
 
